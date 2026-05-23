@@ -1,0 +1,6 @@
+{
+  "name": "Merkhain",
+  "description": "Premium tactical and streetwear custom patch e-commerce storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
